@@ -12,7 +12,13 @@
             "ja-space-around-link": {
                 "before": true,
                 "after": true
-            }
+            },
+            /*
+            `a / b` のようなスラッシュの前後のスペースを許可する
+            `a/b`, `a / b` どちらもエラーとしては扱われなくなるため，手作業作成する文書の品質を保ちたければ，
+            この設定を true にしたうえで特定フォルダだけ textlintignore するのが良い
+            */
+            "ja-no-space-around-slash": false
         }
     }
 }
